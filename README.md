@@ -1,11 +1,24 @@
-<div align="center">
+# CampusCore — College Management System
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A full-stack College Management System for managing academic departments, students, faculty, courses, enrollments, grades, class attendance, and tuition fee billing.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
+- **Frontend**: React 19, TypeScript, Tailwind CSS
+- **Backend**: Express (`server.ts`, `server/routes.ts`, `server/auth.ts`)
+- **Database**: Embedded PostgreSQL (`@electric-sql/pglite`) stored under `./data/college_pg`
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Roles & Capabilities
+- **Registrar / Admin**: Admit students, manage academic status, create courses, assign faculty, enroll students, enter grades, mark attendance, and issue/collect tuition invoices.
+- **Faculty**: View assigned courses and student rosters, record daily class attendance, and submit student grades.
+- **Student**: Browse the Fall 2026 course catalog, register or drop courses, view GPA and grades, review attendance records, and pay tuition invoices.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Running Locally
+```bash
+npm install
+npm run dev
+```
 
-</div>
+## Demo Accounts
+- **Registrar / Admin**: `dean.vance@college.edu` / `Admin#2026`
+- **Faculty**: `prof.morales@college.edu` / `Faculty#2026`
+- **Student**: `marcus.chen@college.edu` / `Student#2026`
